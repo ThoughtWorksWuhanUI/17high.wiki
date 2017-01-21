@@ -10,4 +10,6 @@ nvm list
 Because IDEA doesn't aware of nvm. It will run with default node.
 
 2.Configure nodejs plugin
-![](https://cloud.githubusercontent.com/assets/5471228/22171717/263f74f2-dfcf-11e6-8bc8-a9aaeb2e3753.png)
+![](https://cloud.githubusercontent.com/assets/5471228/22173186/023eebb0-dff6-11e6-9eba-ad073c1ebdb2.png)
+
+You can run with debugger mode.
